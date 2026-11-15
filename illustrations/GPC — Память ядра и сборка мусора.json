@@ -1,0 +1,207 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 40,
+   "y": 80,
+   "width": 160,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 80,
+   "width": 160,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 360,
+   "y": 80,
+   "width": 200,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 66,
+   "text": "половина 0: 128 МБ",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 280,
+   "y": 66,
+   "text": "половина 1: 128 МБ",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 460,
+   "y": 66,
+   "text": "массивы t4_set: 256 МБ",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 44,
+   "y": 86,
+   "width": 22,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "muted",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 68,
+   "y": 86,
+   "width": 30,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "muted",
+   "dash": true,
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 100,
+   "y": 86,
+   "width": 16,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "muted",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 118,
+   "y": 86,
+   "width": 40,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "muted",
+   "dash": true,
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 160,
+   "y": 86,
+   "width": 18,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "muted",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 204,
+   "y": 86,
+   "width": 56,
+   "height": 48,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "muted",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 120,
+   "y": 150,
+   "points": [
+    0,
+    0,
+    112,
+    0
+   ],
+   "strokeWidth": 1.5,
+   "strokeRole": "accent",
+   "fillRole": "accent",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 176,
+   "y": 166,
+   "text": "SQ живых структур",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 180,
+   "y": 74,
+   "points": [
+    0,
+    0,
+    0,
+    72
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "accent",
+   "dash": true,
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 180,
+   "y": 190,
+   "text": "порог: середина свободного места",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 220,
+   "text": "закрашено: живые деревья; пунктир: мусор",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-17",
+   "draggable": true
+  }
+ ]
+}

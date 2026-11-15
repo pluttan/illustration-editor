@@ -1,0 +1,263 @@
+{
+ "science": "electronics",
+ "elements": [
+  {
+   "type": "text",
+   "x": 300,
+   "y": 40,
+   "text": "питание: 1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 300,
+   "y": 52,
+   "points": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 235,
+   "y": 80,
+   "width": 130,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 98.0,
+   "text": "p-транзистор",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 113.0,
+   "text": "открыт, когда на входе 0",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 300,
+   "y": 130,
+   "points": [
+    0,
+    0,
+    0,
+    80
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "circle",
+   "x": 300,
+   "y": 170,
+   "radius": 3,
+   "strokeWidth": 1,
+   "fillRole": "fg",
+   "strokeRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 300,
+   "y": 170,
+   "points": [
+    0,
+    0,
+    140,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 170,
+   "text": "выход",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 235,
+   "y": 210,
+   "width": 130,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 228.0,
+   "text": "n-транзистор",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 243.0,
+   "text": "открыт, когда на входе 1",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 300,
+   "y": 260,
+   "points": [
+    0,
+    0,
+    0,
+    30
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 304,
+   "text": "земля: 0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 110,
+   "y": 170,
+   "text": "вход",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 135,
+   "y": 170,
+   "points": [
+    0,
+    0,
+    55,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 190,
+   "y": 105,
+   "points": [
+    0,
+    0,
+    0,
+    130
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 190,
+   "y": 105,
+   "points": [
+    0,
+    0,
+    45,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 190,
+   "y": 235,
+   "points": [
+    0,
+    0,
+    45,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 210,
+   "text": "вход 0 → выход 1",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 228,
+   "text": "вход 1 → выход 0",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-21",
+   "draggable": true
+  }
+ ]
+}

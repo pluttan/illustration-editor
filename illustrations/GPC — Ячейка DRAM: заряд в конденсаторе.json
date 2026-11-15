@@ -1,0 +1,298 @@
+{
+ "science": "electronics",
+ "elements": [
+  {
+   "type": "line",
+   "x": 120,
+   "y": 50,
+   "points": [
+    0,
+    0,
+    0,
+    270
+   ],
+   "strokeWidth": 1.5,
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 96,
+   "y": 190,
+   "text": "линия бита",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "rotation": -90,
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 100,
+   "y": 80,
+   "points": [
+    0,
+    0,
+    370,
+    0
+   ],
+   "strokeWidth": 1.5,
+   "strokeRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 410,
+   "y": 64,
+   "text": "линия слова",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 170,
+   "y": 150,
+   "width": 100,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 220.0,
+   "y": 168.0,
+   "text": "ключ",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 220.0,
+   "y": 183.0,
+   "text": "транзистор",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 120,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    50,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 220,
+   "y": 80,
+   "points": [
+    0,
+    0,
+    0,
+    70
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 270,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    60,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 330,
+   "y": 145,
+   "points": [
+    0,
+    0,
+    0,
+    60
+   ],
+   "strokeWidth": 2,
+   "strokeRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 346,
+   "y": 145,
+   "points": [
+    0,
+    0,
+    0,
+    60
+   ],
+   "strokeWidth": 2,
+   "strokeRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 320,
+   "y": 155,
+   "text": "+",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 356,
+   "y": 155,
+   "text": "−",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 320,
+   "y": 175,
+   "text": "+",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 356,
+   "y": 175,
+   "text": "−",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 320,
+   "y": 195,
+   "text": "+",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 356,
+   "y": 195,
+   "text": "−",
+   "fontSize": 10,
+   "fillRole": "accent",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 338,
+   "y": 225,
+   "text": "конденсатор",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 346,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    64,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 410,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    0,
+    95
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 392,
+   "y": 270,
+   "points": [
+    0,
+    0,
+    36,
+    0
+   ],
+   "strokeWidth": 1.5,
+   "strokeRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 410,
+   "y": 290,
+   "text": "земля",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 290,
+   "y": 330,
+   "text": "заряд есть: 1, заряда нет: 0",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-24",
+   "draggable": true
+  }
+ ]
+}

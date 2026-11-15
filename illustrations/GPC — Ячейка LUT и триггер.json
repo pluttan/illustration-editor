@@ -1,0 +1,603 @@
+{
+ "science": "electronics",
+ "elements": [
+  {
+   "type": "text",
+   "x": 60,
+   "y": 150,
+   "text": "a",
+   "fontSize": 12,
+   "fillRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 75,
+   "y": 150,
+   "points": [
+    0,
+    0,
+    73,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 60,
+   "y": 190,
+   "text": "b",
+   "fontSize": 12,
+   "fillRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 75,
+   "y": 190,
+   "points": [
+    0,
+    0,
+    73,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 60,
+   "y": 230,
+   "text": "c",
+   "fontSize": 12,
+   "fillRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 75,
+   "y": 230,
+   "points": [
+    0,
+    0,
+    73,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 60,
+   "y": 270,
+   "text": "d",
+   "fontSize": 12,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 75,
+   "y": 270,
+   "points": [
+    0,
+    0,
+    73,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 120,
+   "width": 160,
+   "height": 180,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 230,
+   "y": 104,
+   "text": "LUT: таблица на 16 бит",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 166,
+   "y": 136,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 180,
+   "y": 150,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 136,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 214,
+   "y": 150,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 234,
+   "y": 136,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 248,
+   "y": 150,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 268,
+   "y": 136,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 282,
+   "y": 150,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 166,
+   "y": 174,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 180,
+   "y": 188,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 174,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 214,
+   "y": 188,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 234,
+   "y": 174,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 248,
+   "y": 188,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 268,
+   "y": 174,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 282,
+   "y": 188,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 166,
+   "y": 212,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 180,
+   "y": 226,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 212,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 214,
+   "y": 226,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 234,
+   "y": 212,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 248,
+   "y": 226,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 268,
+   "y": 212,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 282,
+   "y": 226,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-34",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 166,
+   "y": 250,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-35",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 180,
+   "y": 264,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-36",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 250,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-37",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 214,
+   "y": 264,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-38",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 234,
+   "y": 250,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-39",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 248,
+   "y": 264,
+   "text": "1",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-40",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 268,
+   "y": 250,
+   "width": 28,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-41",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 282,
+   "y": 264,
+   "text": "0",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-42",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 210,
+   "points": [
+    0,
+    0,
+    74,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-43",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 347,
+   "y": 194,
+   "text": "бит 9",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-44",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 384,
+   "y": 170,
+   "width": 92,
+   "height": 80,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-45",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 430.0,
+   "y": 203.0,
+   "text": "триггер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-46",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 430.0,
+   "y": 218.0,
+   "text": "помнит бит",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-47",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 430,
+   "y": 312,
+   "text": "такт",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-48",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 430,
+   "y": 298,
+   "points": [
+    0,
+    0,
+    0,
+    -48
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-49",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 476,
+   "y": 210,
+   "points": [
+    0,
+    0,
+    64,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-50",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 556,
+   "y": 210,
+   "text": "Q",
+   "fontSize": 12,
+   "fillRole": "fg",
+   "id": "el-51",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 230,
+   "y": 324,
+   "text": "a b c d = 1 0 0 1: адрес 9",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-52",
+   "draggable": true
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 20,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 33.0,
+   "text": "браузер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 48.0,
+   "text": "страница HTML",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 72,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 85.0,
+   "text": "JupyterLab",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 100.0,
+   "text": "пространство TeraCloud",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 60,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 124,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 137.0,
+   "text": "программа",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 152.0,
+   "text": "Python или C++",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 112,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 176,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 189.0,
+   "text": "библиотека",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 204.0,
+   "text": "gpc64io, lnh64.so",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 164,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 228,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 241.0,
+   "text": "устройство /dev/gpcN",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 256.0,
+   "text": "драйвер Леонарда или gpc-compat",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 216,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 280,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "science": "electronics",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 293.0,
+   "text": "PCIe",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 308.0,
+   "text": "окна BAR",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 268,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 332,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "science": "electronics",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 345.0,
+   "text": "почтовый блок",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 360.0,
+   "text": "кольца H2C и C2H",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 320,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 384,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "science": "electronics",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 397.0,
+   "text": "ядро GPC",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 412.0,
+   "text": "CPE и SPE",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 372,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 436,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "science": "electronics",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 449.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 310.0,
+   "y": 464.0,
+   "text": "структуры",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-34",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 310,
+   "y": 424,
+   "points": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-35",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 440,
+   "y": 20,
+   "points": [
+    0,
+    0,
+    0,
+    248
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "muted",
+   "id": "el-36",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 500,
+   "y": 139.6,
+   "text": "компьютер-хост",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-37",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 440,
+   "y": 280,
+   "points": [
+    0,
+    0,
+    0,
+    196
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "muted",
+   "id": "el-38",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 500,
+   "y": 373.59999999999997,
+   "text": "карта ПЛИС",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-39",
+   "draggable": true
+  }
+ ]
+}

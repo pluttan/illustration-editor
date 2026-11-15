@@ -1,0 +1,647 @@
+{
+ "science": "electronics",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 20,
+   "y": 190,
+   "width": 90,
+   "height": 70,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 65.0,
+   "y": 218.0,
+   "text": "PCIe",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 65.0,
+   "y": 233.0,
+   "text": "к хосту",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 110,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    40,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 170,
+   "width": 110,
+   "height": 110,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 205.0,
+   "y": 218.0,
+   "text": "почтовый блок",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 205.0,
+   "y": 233.0,
+   "text": "кольца, сброс",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 260,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 290,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    0,
+    -150
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 290,
+   "y": 75,
+   "points": [
+    0,
+    0,
+    40,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 318,
+   "y": 67,
+   "width": 10,
+   "height": 16,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 45,
+   "width": 140,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 68.0,
+   "text": "группа 0: 18 ядер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 83.0,
+   "text": "свой такт, SLR 0",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 75,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 500,
+   "y": 50,
+   "width": 90,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 68.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 83.0,
+   "text": "16 ГБ",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 260,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 290,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    0,
+    -50
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 290,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    40,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 318,
+   "y": 167,
+   "width": 10,
+   "height": 16,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 145,
+   "width": 140,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 168.0,
+   "text": "группа 1: 18 ядер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 183.0,
+   "text": "свой такт, SLR 1",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 175,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 500,
+   "y": 150,
+   "width": 90,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 168.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 183.0,
+   "text": "16 ГБ",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 260,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 290,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    0,
+    50
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 290,
+   "y": 275,
+   "points": [
+    0,
+    0,
+    40,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 318,
+   "y": 267,
+   "width": 10,
+   "height": 16,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "fg",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 245,
+   "width": 140,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-34",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 268.0,
+   "text": "группа 2: 18 ядер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-35",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 283.0,
+   "text": "свой такт, SLR 2",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-36",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 275,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-37",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 500,
+   "y": 250,
+   "width": 90,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-38",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 268.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-39",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 283.0,
+   "text": "16 ГБ",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-40",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 260,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-41",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 290,
+   "y": 225,
+   "points": [
+    0,
+    0,
+    0,
+    150
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-42",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 290,
+   "y": 375,
+   "points": [
+    0,
+    0,
+    40,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-43",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 318,
+   "y": 367,
+   "width": 10,
+   "height": 16,
+   "strokeWidth": 1,
+   "fillRole": "accent-60",
+   "strokeRole": "fg",
+   "id": "el-44",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 345,
+   "width": 140,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-45",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 368.0,
+   "text": "группа 3: 18 ядер",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-46",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 400.0,
+   "y": 383.0,
+   "text": "свой такт, SLR 3",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-47",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 375,
+   "points": [
+    0,
+    0,
+    30,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-48",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 500,
+   "y": 350,
+   "width": 90,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-49",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 368.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-50",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545.0,
+   "y": 383.0,
+   "text": "16 ГБ",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-51",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 444,
+   "text": "между тактами: асинхронная очередь с регистром на выходе",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-52",
+   "draggable": true
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "text",
+   "x": 300,
+   "y": 24,
+   "text": "ключи: 1A2B, 1A2C, 1A7F, 3C00",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 220,
+   "y": 44,
+   "width": 160,
+   "height": 64,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300,
+   "y": 58,
+   "text": "узел: байт 0",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 240,
+   "y": 72,
+   "width": 50,
+   "height": 26,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 265,
+   "y": 85,
+   "text": "1A",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 310,
+   "y": 72,
+   "width": 50,
+   "height": 26,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 335,
+   "y": 85,
+   "text": "3C",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 265,
+   "y": 98,
+   "points": [
+    0,
+    0,
+    -65,
+    70
+   ],
+   "strokeWidth": 1.5,
+   "strokeRole": "accent",
+   "fillRole": "accent",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 335,
+   "y": 98,
+   "points": [
+    0,
+    0,
+    85,
+    70
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 70,
+   "y": 168,
+   "width": 260,
+   "height": 74,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 182,
+   "text": "значения: байт 1 после 1A",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 86,
+   "y": 196,
+   "width": 68,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 208,
+   "text": "2B",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 120,
+   "y": 223,
+   "text": "v1",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 166,
+   "y": 196,
+   "width": 68,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 208,
+   "text": "2C",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 200,
+   "y": 223,
+   "text": "v2",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 246,
+   "y": 196,
+   "width": 68,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 280,
+   "y": 208,
+   "text": "7F",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 280,
+   "y": 223,
+   "text": "v3",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 360,
+   "y": 168,
+   "width": 150,
+   "height": 74,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 435.0,
+   "y": 198.0,
+   "text": "пачка",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 435.0,
+   "y": 213.0,
+   "text": "3C00 → v4",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 290,
+   "y": 270,
+   "text": "поиск 1A2C: байт 1A в корне, затем байт 2C",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-24",
+   "draggable": true
+  }
+ ]
+}
