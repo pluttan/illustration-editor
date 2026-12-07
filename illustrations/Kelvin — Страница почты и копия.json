@@ -1,0 +1,354 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 20,
+   "y": 110,
+   "width": 80,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 60.0,
+   "y": 140.0,
+   "text": "хост",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 100,
+   "y": 140,
+   "points": [
+    0,
+    0,
+    60,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 128,
+   "text": "PCIe",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 160,
+   "y": 40,
+   "width": 180,
+   "height": 210,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 54,
+   "text": "gpc_mailbox: страница ядра",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 172,
+   "y": 70,
+   "width": 156,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 86,
+   "text": "кольцо H2C, слова 0–251",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 172,
+   "y": 112,
+   "width": 156,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 128,
+   "text": "pidx, START, CONFIG",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 172,
+   "y": 154,
+   "width": 156,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 170,
+   "text": "cidx, STATE",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 172,
+   "y": 196,
+   "width": 156,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 212,
+   "text": "кольцо C2H, слова 261–511",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 410,
+   "y": 40,
+   "width": 160,
+   "height": 126,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 54,
+   "text": "msg_copy: копия",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 422,
+   "y": 70,
+   "width": 136,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 86,
+   "text": "кольцо H2C",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 422,
+   "y": 112,
+   "width": 136,
+   "height": 32,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 490,
+   "y": 128,
+   "text": "pidx, START, CONFIG",
+   "fontSize": 9,
+   "fillRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 340,
+   "y": 86,
+   "points": [
+    0,
+    0,
+    70,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 375,
+   "y": 74,
+   "text": "вниз",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 410,
+   "y": 150,
+   "points": [
+    0,
+    0,
+    -70,
+    20
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 378,
+   "y": 174,
+   "text": "cidx",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 410,
+   "y": 206,
+   "width": 160,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 490.0,
+   "y": 219.0,
+   "text": "rvcore",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 490.0,
+   "y": 234.0,
+   "text": "программа",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 490,
+   "y": 166,
+   "points": [
+    0,
+    0,
+    0,
+    40
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 410,
+   "y": 226,
+   "points": [
+    0,
+    0,
+    -70,
+    -14
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 376,
+   "y": 234,
+   "text": "ответы",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-30",
+   "draggable": true
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "text",
+   "x": 70,
+   "y": 54,
+   "text": "список",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 70,
+   "text": "до 16 ветвей",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 46,
+   "width": 100,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 200.0,
+   "y": 60.0,
+   "text": "03 0A 7F",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 250,
+   "y": 46,
+   "width": 80,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 290.0,
+   "y": 60.0,
+   "text": "запись 03",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 46,
+   "width": 80,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 370.0,
+   "y": 60.0,
+   "text": "запись 0A",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 410,
+   "y": 46,
+   "width": 80,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 450.0,
+   "y": 60.0,
+   "text": "запись 7F",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 124,
+   "text": "битовая карта",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 140,
+   "text": "17–31 ветвь",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 116,
+   "width": 130,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 215.0,
+   "y": 130.0,
+   "text": "256 бит, 4 слова",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 280,
+   "y": 116,
+   "width": 210,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 385.0,
+   "y": 130.0,
+   "text": "записи подряд, по порядку ветвей",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 194,
+   "text": "DIRECT",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 70,
+   "y": 210,
+   "text": "от 32 ветвей",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 150,
+   "y": 186,
+   "width": 130,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 215.0,
+   "y": 200.0,
+   "text": "256 бит, 4 слова",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 280,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 295.0,
+   "y": 200.0,
+   "text": "00",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 310,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 325.0,
+   "y": 200.0,
+   "text": "01",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 340,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 355.0,
+   "y": 200.0,
+   "text": "02",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 370,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 385.0,
+   "y": 200.0,
+   "text": "03",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 400,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 415.0,
+   "y": 200.0,
+   "text": "…",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 430,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 445.0,
+   "y": 200.0,
+   "text": "FE",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 460,
+   "y": 186,
+   "width": 30,
+   "height": 28,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 475.0,
+   "y": 200.0,
+   "text": "FF",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-34",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 385,
+   "y": 232,
+   "text": "место под каждый байт, пустое место хранит 0",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-35",
+   "draggable": true
+  }
+ ]
+}

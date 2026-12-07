@@ -1,0 +1,433 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 40,
+   "y": 40,
+   "width": 450,
+   "height": 250,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "dash": [
+    6,
+    4
+   ],
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 96,
+   "y": 28,
+   "text": "gpc64_node",
+   "fontSize": 10,
+   "fillRole": "muted",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 60,
+   "width": 140,
+   "height": 56,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130.0,
+   "y": 81.0,
+   "text": "rvcore",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130.0,
+   "y": 96.0,
+   "text": "RV64IM, программа",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 300,
+   "y": 60,
+   "width": 170,
+   "height": 56,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 385.0,
+   "y": 81.0,
+   "text": "ядро Kelvin",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 385.0,
+   "y": 96.0,
+   "text": "команды над деревьями",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 200,
+   "y": 78,
+   "points": [
+    0,
+    0,
+    100,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 68,
+   "text": "custom-0",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 200,
+   "y": 100,
+   "points": [
+    0,
+    0,
+    100,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 250,
+   "y": 89,
+   "text": "окно 0x300000",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 150,
+   "width": 64,
+   "height": 44,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 92.0,
+   "y": 165.0,
+   "text": "ПЗУ",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 92.0,
+   "y": 180.0,
+   "text": "512 слов",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 136,
+   "y": 150,
+   "width": 64,
+   "height": 44,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 168.0,
+   "y": 165.0,
+   "text": "ОЗУ",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 168.0,
+   "y": 180.0,
+   "text": "64 КБ",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 92,
+   "y": 116,
+   "points": [
+    0,
+    0,
+    0,
+    34
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 168,
+   "y": 116,
+   "points": [
+    0,
+    0,
+    0,
+    34
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 226,
+   "width": 140,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130.0,
+   "y": 244.0,
+   "text": "msg_copy",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130.0,
+   "y": 259.0,
+   "text": "копия почты, qcl",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-23",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 200,
+   "y": 108,
+   "points": [
+    0,
+    0,
+    22,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-24",
+   "draggable": true
+  },
+  {
+   "type": "line",
+   "x": 222,
+   "y": 108,
+   "points": [
+    0,
+    0,
+    0,
+    143
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-25",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 222,
+   "y": 251,
+   "points": [
+    0,
+    0,
+    -22,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-26",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 262,
+   "y": 200,
+   "text": "0x200000",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-27",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 130,
+   "y": 276,
+   "points": [
+    0,
+    0,
+    0,
+    42
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-28",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 130,
+   "y": 332,
+   "text": "к почтовому блоку: AXI-lite и поток",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-29",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 385,
+   "y": 116,
+   "points": [
+    0,
+    0,
+    0,
+    202
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 420,
+   "y": 332,
+   "text": "DDR4: AXI4, 512 бит",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 78,
+   "points": [
+    0,
+    0,
+    70,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 545,
+   "y": 64,
+   "text": "пул страниц",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 470,
+   "y": 100,
+   "points": [
+    0,
+    0,
+    70,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-34",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 548,
+   "y": 114,
+   "text": "перестройка",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-35",
+   "draggable": true
+  }
+ ]
+}

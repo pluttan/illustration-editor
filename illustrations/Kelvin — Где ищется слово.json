@@ -1,0 +1,259 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 20,
+   "y": 45,
+   "width": 110,
+   "height": 50,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 75.0,
+   "y": 63.0,
+   "text": "запрос слова",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 75.0,
+   "y": 78.0,
+   "text": "от обхода",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 130,
+   "y": 70,
+   "points": [
+    0,
+    0,
+    60,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 190,
+   "y": 50,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 70.0,
+   "text": "строка прошлого ответа",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 70,
+   "text": "1 такт",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 300,
+   "y": 90,
+   "points": [
+    0,
+    0,
+    0,
+    22
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 350,
+   "y": 101,
+   "text": "строки нет",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 190,
+   "y": 112,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 132.0,
+   "text": "буфер строк: 8 строк",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 132,
+   "text": "2 такта",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 300,
+   "y": 152,
+   "points": [
+    0,
+    0,
+    0,
+    22
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-13",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 350,
+   "y": 163,
+   "text": "строки нет",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-14",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 190,
+   "y": 174,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-15",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 194.0,
+   "text": "кэш строк: 4096 строк",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-16",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 194,
+   "text": "3 такта",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-17",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 300,
+   "y": 214,
+   "points": [
+    0,
+    0,
+    0,
+    22
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 350,
+   "y": 225,
+   "text": "строки нет",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 190,
+   "y": 236,
+   "width": 220,
+   "height": 40,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 256.0,
+   "text": "DDR4",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 480,
+   "y": 256,
+   "text": "около 35 тактов",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-22",
+   "draggable": true
+  }
+ ]
+}

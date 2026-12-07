@@ -1,0 +1,153 @@
+{
+ "science": "cs",
+ "elements": [
+  {
+   "type": "rect",
+   "x": 200,
+   "y": 30,
+   "width": 200,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
+   "id": "el-1",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 53.0,
+   "text": "корень: узел ветвей",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-2",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 300.0,
+   "y": 68.0,
+   "text": "делит по байту 14, ветви 01 и 02",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-3",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 250,
+   "y": 90,
+   "points": [
+    0,
+    0,
+    -80,
+    70
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-4",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 196,
+   "y": 120,
+   "text": "01",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-5",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 350,
+   "y": 90,
+   "points": [
+    0,
+    0,
+    80,
+    70
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 404,
+   "y": 120,
+   "text": "02",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 60,
+   "y": 160,
+   "width": 210,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 165.0,
+   "y": 183.0,
+   "text": "пачка: 5 пар",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 165.0,
+   "y": 198.0,
+   "text": "ключи …01 00 до …01 04",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 330,
+   "y": 160,
+   "width": 210,
+   "height": 60,
+   "strokeWidth": 1,
+   "fillRole": "none",
+   "strokeRole": "fg",
+   "id": "el-11",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 435.0,
+   "y": 183.0,
+   "text": "пачка: 4 пары",
+   "fontSize": 11,
+   "fillRole": "fg",
+   "id": "el-12",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 435.0,
+   "y": 198.0,
+   "text": "ключи …02 00 до …02 03",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-13",
+   "draggable": true
+  }
+ ]
+}
