@@ -269,9 +269,9 @@
   },
   {
    "type": "text",
-   "x": 378,
-   "y": 174,
-   "text": "cidx",
+   "x": 376,
+   "y": 176,
+   "text": "cidx, STATE",
    "fontSize": 9,
    "fillRole": "muted",
    "id": "el-24",

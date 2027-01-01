@@ -30,9 +30,9 @@
   {
    "type": "rect",
    "x": 60,
-   "y": 60,
+   "y": 56,
    "width": 140,
-   "height": 56,
+   "height": 66,
    "strokeWidth": 1,
    "fillRole": "accent-20",
    "strokeRole": "fg",
@@ -42,7 +42,7 @@
   {
    "type": "text",
    "x": 130.0,
-   "y": 81.0,
+   "y": 82.0,
    "text": "rvcore",
    "fontSize": 11,
    "fillRole": "fg",
@@ -52,7 +52,7 @@
   {
    "type": "text",
    "x": 130.0,
-   "y": 96.0,
+   "y": 97.0,
    "text": "RV64IM, программа",
    "fontSize": 9,
    "fillRole": "muted",
@@ -62,9 +62,9 @@
   {
    "type": "rect",
    "x": 300,
-   "y": 60,
+   "y": 56,
    "width": 170,
-   "height": 56,
+   "height": 66,
    "strokeWidth": 1,
    "fillRole": "accent-20",
    "strokeRole": "fg",
@@ -74,7 +74,7 @@
   {
    "type": "text",
    "x": 385.0,
-   "y": 81.0,
+   "y": 82.0,
    "text": "ядро Kelvin",
    "fontSize": 11,
    "fillRole": "fg",
@@ -84,7 +84,7 @@
   {
    "type": "text",
    "x": 385.0,
-   "y": 96.0,
+   "y": 97.0,
    "text": "команды над деревьями",
    "fontSize": 9,
    "fillRole": "muted",
@@ -94,7 +94,7 @@
   {
    "type": "arrow",
    "x": 200,
-   "y": 78,
+   "y": 74,
    "points": [
     0,
     0,
@@ -110,7 +110,7 @@
   {
    "type": "text",
    "x": 250,
-   "y": 68,
+   "y": 64,
    "text": "custom-0",
    "fontSize": 9,
    "fillRole": "muted",
@@ -120,7 +120,7 @@
   {
    "type": "arrow",
    "x": 200,
-   "y": 100,
+   "y": 96,
    "points": [
     0,
     0,
@@ -136,7 +136,7 @@
   {
    "type": "text",
    "x": 250,
-   "y": 89,
+   "y": 85,
    "text": "окно 0x300000",
    "fontSize": 9,
    "fillRole": "muted",
@@ -201,7 +201,7 @@
    "type": "text",
    "x": 168.0,
    "y": 180.0,
-   "text": "64 КБ",
+   "text": "128 КБ",
    "fontSize": 9,
    "fillRole": "muted",
    "id": "el-18",
@@ -210,12 +210,12 @@
   {
    "type": "line",
    "x": 92,
-   "y": 116,
+   "y": 122,
    "points": [
     0,
     0,
     0,
-    34
+    28
    ],
    "strokeWidth": 1,
    "strokeRole": "fg",
@@ -225,12 +225,12 @@
   {
    "type": "line",
    "x": 168,
-   "y": 116,
+   "y": 122,
    "points": [
     0,
     0,
     0,
-    34
+    28
    ],
    "strokeWidth": 1,
    "strokeRole": "fg",
@@ -272,7 +272,7 @@
   {
    "type": "line",
    "x": 200,
-   "y": 108,
+   "y": 106,
    "points": [
     0,
     0,
@@ -287,12 +287,12 @@
   {
    "type": "line",
    "x": 222,
-   "y": 108,
+   "y": 106,
    "points": [
     0,
     0,
     0,
-    143
+    145
    ],
    "strokeWidth": 1,
    "strokeRole": "fg",
@@ -317,8 +317,8 @@
   },
   {
    "type": "text",
-   "x": 262,
-   "y": 200,
+   "x": 250,
+   "y": 180,
    "text": "0x200000",
    "fontSize": 9,
    "fillRole": "muted",
@@ -345,15 +345,30 @@
    "type": "text",
    "x": 130,
    "y": 332,
-   "text": "к почтовому блоку: AXI-lite и поток",
+   "text": "к почтовому блоку: AXI-lite",
    "fontSize": 10,
    "fillRole": "fg",
    "id": "el-29",
    "draggable": true
   },
   {
+   "type": "line",
+   "x": 200,
+   "y": 116,
+   "points": [
+    0,
+    0,
+    85,
+    0
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "id": "el-30",
+   "draggable": true
+  },
+  {
    "type": "arrow",
-   "x": 385,
+   "x": 285,
    "y": 116,
    "points": [
     0,
@@ -364,7 +379,43 @@
    "strokeWidth": 1,
    "strokeRole": "fg",
    "fillRole": "fg",
-   "id": "el-30",
+   "id": "el-31",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 315,
+   "y": 180,
+   "text": "0x400000",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-32",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 285,
+   "y": 332,
+   "text": "поток к хосту",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-33",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 385,
+   "y": 122,
+   "points": [
+    0,
+    0,
+    0,
+    196
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-34",
    "draggable": true
   },
   {
@@ -374,7 +425,7 @@
    "text": "DDR4: AXI4, 512 бит",
    "fontSize": 10,
    "fillRole": "fg",
-   "id": "el-31",
+   "id": "el-35",
    "draggable": true
   },
   {
@@ -390,7 +441,7 @@
    "strokeWidth": 1,
    "strokeRole": "fg",
    "fillRole": "fg",
-   "id": "el-32",
+   "id": "el-36",
    "draggable": true
   },
   {
@@ -400,7 +451,7 @@
    "text": "пул страниц",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-33",
+   "id": "el-37",
    "draggable": true
   },
   {
@@ -416,7 +467,7 @@
    "strokeWidth": 1,
    "strokeRole": "fg",
    "fillRole": "fg",
-   "id": "el-34",
+   "id": "el-38",
    "draggable": true
   },
   {
@@ -426,7 +477,7 @@
    "text": "перестройка",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-35",
+   "id": "el-39",
    "draggable": true
   }
  ]

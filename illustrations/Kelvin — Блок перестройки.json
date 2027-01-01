@@ -22,114 +22,108 @@
    "draggable": true
   },
   {
-   "type": "rect",
-   "x": 100,
-   "y": 60,
-   "width": 90,
-   "height": 36,
-   "strokeWidth": 1,
-   "fillRole": "accent-20",
-   "strokeRole": "fg",
+   "type": "text",
+   "x": 350,
+   "y": 46,
+   "text": "команды над структурой задания",
+   "fontSize": 9,
+   "fillRole": "muted",
    "id": "el-3",
    "draggable": true
   },
   {
-   "type": "text",
-   "x": 145.0,
-   "y": 78.0,
-   "text": "SQ: задание",
-   "fontSize": 10,
-   "fillRole": "fg",
-   "id": "el-4",
-   "draggable": true
-  },
-  {
    "type": "rect",
-   "x": 190,
-   "y": 60,
-   "width": 250,
-   "height": 36,
-   "strokeWidth": 1,
-   "fillRole": "none",
-   "strokeRole": "fg",
-   "id": "el-5",
-   "draggable": true
-  },
-  {
-   "type": "text",
-   "x": 315.0,
-   "y": 78.0,
-   "text": "команды идут, INS и DEL пишут журнал",
-   "fontSize": 10,
-   "fillRole": "fg",
-   "id": "el-6",
-   "draggable": true
-  },
-  {
-   "type": "rect",
-   "x": 440,
-   "y": 60,
-   "width": 80,
-   "height": 36,
-   "strokeWidth": 1,
-   "fillRole": "accent-40",
-   "strokeRole": "fg",
-   "id": "el-7",
-   "draggable": true
-  },
-  {
-   "type": "text",
-   "x": 480.0,
-   "y": 78.0,
-   "text": "записи ждут",
-   "fontSize": 10,
-   "fillRole": "fg",
-   "id": "el-8",
-   "draggable": true
-  },
-  {
-   "type": "rect",
-   "x": 520,
+   "x": 100,
    "y": 60,
    "width": 80,
    "height": 36,
    "strokeWidth": 1,
    "fillRole": "accent-20",
    "strokeRole": "fg",
-   "id": "el-9",
+   "id": "el-4",
    "draggable": true
   },
   {
    "type": "text",
-   "x": 560.0,
+   "x": 140.0,
    "y": 78.0,
-   "text": "новый корень",
+   "text": "SQ: задание",
    "fontSize": 10,
    "fillRole": "fg",
-   "id": "el-10",
+   "id": "el-5",
    "draggable": true
   },
   {
    "type": "rect",
-   "x": 100,
-   "y": 180,
-   "width": 90,
+   "x": 180,
+   "y": 60,
+   "width": 120,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-6",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 240.0,
+   "y": 78.0,
+   "text": "INS и DEL ждут",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-7",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 300,
+   "y": 60,
+   "width": 125,
    "height": 36,
    "strokeWidth": 1,
    "fillRole": "none",
-   "strokeRole": "muted",
-   "dash": [
-    4,
-    3
-   ],
+   "strokeRole": "fg",
+   "id": "el-8",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 362.5,
+   "y": 78.0,
+   "text": "INS и DEL пишут журнал",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-9",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 425,
+   "y": 60,
+   "width": 100,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-10",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 475.0,
+   "y": 78.0,
+   "text": "записи ждут",
+   "fontSize": 10,
+   "fillRole": "fg",
    "id": "el-11",
    "draggable": true
   },
   {
    "type": "rect",
-   "x": 190,
-   "y": 180,
-   "width": 130,
+   "x": 525,
+   "y": 60,
+   "width": 75,
    "height": 36,
    "strokeWidth": 1,
    "fillRole": "accent-20",
@@ -139,9 +133,9 @@
   },
   {
    "type": "text",
-   "x": 255.0,
-   "y": 198.0,
-   "text": "обход и сборка",
+   "x": 562.5,
+   "y": 78.0,
+   "text": "новый корень",
    "fontSize": 10,
    "fillRole": "fg",
    "id": "el-13",
@@ -149,60 +143,120 @@
   },
   {
    "type": "rect",
-   "x": 320,
+   "x": 100,
    "y": 180,
-   "width": 200,
+   "width": 80,
    "height": 36,
    "strokeWidth": 1,
-   "fillRole": "accent-40",
-   "strokeRole": "fg",
+   "fillRole": "none",
+   "strokeRole": "muted",
+   "dash": [
+    4,
+    3
+   ],
    "id": "el-14",
    "draggable": true
   },
   {
-   "type": "text",
-   "x": 420.0,
-   "y": 198.0,
-   "text": "проигрывает журнал",
-   "fontSize": 10,
-   "fillRole": "fg",
+   "type": "rect",
+   "x": 180,
+   "y": 180,
+   "width": 120,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
    "id": "el-15",
    "draggable": true
   },
   {
-   "type": "arrow",
-   "x": 145,
-   "y": 96,
-   "points": [
-    0,
-    0,
-    70,
-    84
-   ],
-   "strokeWidth": 1,
-   "strokeRole": "fg",
+   "type": "text",
+   "x": 240.0,
+   "y": 198.0,
+   "text": "обход и сборка",
+   "fontSize": 10,
    "fillRole": "fg",
    "id": "el-16",
    "draggable": true
   },
   {
-   "type": "text",
-   "x": 150,
-   "y": 140,
-   "text": "задание",
-   "fontSize": 9,
-   "fillRole": "muted",
+   "type": "rect",
+   "x": 300,
+   "y": 180,
+   "width": 125,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-20",
+   "strokeRole": "fg",
    "id": "el-17",
    "draggable": true
   },
   {
+   "type": "text",
+   "x": 362.5,
+   "y": 198.0,
+   "text": "конец сборки",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-18",
+   "draggable": true
+  },
+  {
+   "type": "rect",
+   "x": 425,
+   "y": 180,
+   "width": 100,
+   "height": 36,
+   "strokeWidth": 1,
+   "fillRole": "accent-40",
+   "strokeRole": "fg",
+   "id": "el-19",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 475.0,
+   "y": 198.0,
+   "text": "проигрывает журнал",
+   "fontSize": 10,
+   "fillRole": "fg",
+   "id": "el-20",
+   "draggable": true
+  },
+  {
    "type": "arrow",
-   "x": 330,
+   "x": 140,
    "y": 96,
    "points": [
     0,
     0,
-    50,
+    60,
+    84
+   ],
+   "strokeWidth": 1,
+   "strokeRole": "fg",
+   "fillRole": "fg",
+   "id": "el-21",
+   "draggable": true
+  },
+  {
+   "type": "text",
+   "x": 142,
+   "y": 140,
+   "text": "задание",
+   "fontSize": 9,
+   "fillRole": "muted",
+   "id": "el-22",
+   "draggable": true
+  },
+  {
+   "type": "arrow",
+   "x": 362,
+   "y": 96,
+   "points": [
+    0,
+    0,
+    0,
     84
    ],
    "strokeWidth": 1,
@@ -212,7 +266,7 @@
     4,
     3
    ],
-   "id": "el-18",
+   "id": "el-23",
    "draggable": true
   },
   {
@@ -222,12 +276,12 @@
    "text": "журнал",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-19",
+   "id": "el-24",
    "draggable": true
   },
   {
    "type": "arrow",
-   "x": 440,
+   "x": 425,
    "y": 180,
    "points": [
     0,
@@ -238,22 +292,22 @@
    "strokeWidth": 1,
    "strokeRole": "fg",
    "fillRole": "fg",
-   "id": "el-20",
+   "id": "el-25",
    "draggable": true
   },
   {
    "type": "text",
-   "x": 470,
+   "x": 450,
    "y": 140,
    "text": "догнал",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-21",
+   "id": "el-26",
    "draggable": true
   },
   {
    "type": "arrow",
-   "x": 520,
+   "x": 525,
    "y": 180,
    "points": [
     0,
@@ -264,7 +318,7 @@
    "strokeWidth": 1,
    "strokeRole": "fg",
    "fillRole": "fg",
-   "id": "el-22",
+   "id": "el-27",
    "draggable": true
   },
   {
@@ -274,7 +328,7 @@
    "text": "ответ",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-23",
+   "id": "el-28",
    "draggable": true
   },
   {
@@ -284,23 +338,23 @@
    "points": [
     0,
     0,
-    480,
+    500,
     0
    ],
    "strokeWidth": 1,
    "strokeRole": "muted",
    "fillRole": "muted",
-   "id": "el-24",
+   "id": "el-29",
    "draggable": true
   },
   {
    "type": "text",
-   "x": 340,
+   "x": 350,
    "y": 264,
    "text": "время",
    "fontSize": 9,
    "fillRole": "muted",
-   "id": "el-25",
+   "id": "el-30",
    "draggable": true
   }
  ]
